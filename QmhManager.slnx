@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Qmh/Qmh.csproj" />
+  <Project Path="QmhTest/QmhTest.csproj" />
+</Solution>
